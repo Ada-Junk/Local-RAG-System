@@ -15,9 +15,6 @@
 * 🌊 **丝滑的用户体验 (TTFT & Streaming)：** 完美解决 RAG 系统的 TTFT（首字响应时间）痛点。在检索阶段提供优雅的 UI 等待动画，首字生成后无缝切换为打字机流式输出（Streaming），体验媲美商用闭源大模型。
 * 🧩 **现代化底层架构：** 抛弃过时的 LangChain 社区庞杂包，全面采用 `langchain-core` 与官方独立集成包构建，底层代码极简且稳定。
 
-## 📸 运行演示 (Demo)
-
-![Demo](C:\Users\10052\Desktop\Demo.png)
 
 ## 🛠️ 技术栈 (Tech Stack)
 
